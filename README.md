@@ -24,9 +24,10 @@
 
 ### &nbsp;About Me :
 
-I am a Medical Physicist, Researcher and Programming & AI Enthusiast <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">.
+I am a Medical Physicist, Researcher and AI Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">.
 
-- 🏥 Radiotherapy Clinical Scientific Computing Lead at The Christie Hospital NHS.
+- ✨ AI Engineer, Incubator for AI (i.AI) in UK Gov.
+- 🏥 Honorary Principal Clinical Scientific Computing Lead at The Christie Hospital NHS.
 - 🔭 Honorary Researcher at The University of Manchester.
 - 🤖 Fascinated by AI & get to explore this in both an academic and practitioner manner.
 - ⚡ In my free time I play video games and contribute to various software projects.
